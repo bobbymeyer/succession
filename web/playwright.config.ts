@@ -1,5 +1,11 @@
 import { defineConfig, devices } from "@playwright/test";
 
+// Since Playwright 1.57, Chromium service-worker requests go through
+// Playwright's own network layer, and with the context set offline the page's
+// scripts fail to load even though public/sw.js has them cached, which a real
+// browser serves. Opting out keeps tests/offline.spec.ts testing the browser.
+process.env.PLAYWRIGHT_DISABLE_SERVICE_WORKER_NETWORK = "1";
+
 // Runs against the production build, served the way GitHub Pages will serve
 // it. `npm run build` first.
 export default defineConfig({
