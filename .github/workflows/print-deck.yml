@@ -1,5 +1,5 @@
 # Build the print deck and publish it as a GitHub release, so the download
-# link in docs/CARDS.md and the README
+# link in docs/CARDS.md and docs/play.md
 #   https://github.com/<owner>/<repo>/releases/latest/download/succession-print-deck.zip
 # always serves the cards as main prints them. The same release carries the
 # print-and-play PDFs (the rulebook and every card, nine to a page) and the
