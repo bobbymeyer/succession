@@ -1,8 +1,12 @@
 # Developing Court of Succession
 
 The simulator, the print tooling and the browser game, for anyone changing
-them. Players want the [README](../README.md); the balance numbers are in
+them. Players want [play.md](play.md); the balance numbers are in
 [BALANCE.md](BALANCE.md).
+
+The rules engine is a dependency-free Python package (`succession/`), and the
+browser game runs that same package in the page under Pyodide, so a bot, a
+terminal player and a browser player all play the identical game.
 
 The simulator is stdlib only, Python 3.10+. It runs the same from a terminal
 or from a chat code-execution sandbox — no install step, no packages to fetch.
